@@ -1,0 +1,27 @@
+# 构建产物
+build/
+.gradle/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Android Studio
+.idea/
+*.iml
+.cxx/
+captures/
+navigation/
+# 仅保留提交的签名配置
+*.jks
+*.keystore
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+*.log
+
+node_modules/
+_*.html
