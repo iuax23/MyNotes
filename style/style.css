@@ -207,6 +207,11 @@
   .changelog { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; font-size: 13.5px; color: var(--text-sub); }
   .changelog li { display: flex; gap: 10px; line-height: 1.7; }
   .changelog b { color: var(--text); font-weight: 600; }
+  .changelog-more {
+    display: inline-block; margin-top: 14px; font-size: 13px; font-weight: 600;
+    color: var(--primary); border-bottom: 1px solid transparent; transition: .2s;
+  }
+  .changelog-more:hover { border-color: var(--primary); }
 
   footer { border-top: 1px solid var(--line); padding: 30px 0 42px; font-size: 13px; color: var(--text-sub); }
   .foot { display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; align-items: center; }
